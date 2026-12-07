@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Confirming your payment | Diplomacy Unveiled</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Public+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="mark" href="/">Diplomacy Unveiled</a>
+  </div>
+</header>
+
+<main class="page">
+  <div class="wrap">
+    <div class="narrow" id="view" aria-live="polite">
+
+      <div id="s-checking">
+        <h1>Confirming your payment</h1>
+        <p class="status-line"><span class="spinner" aria-hidden="true"></span><span>This usually takes a few seconds. Please keep this page open.</span></p>
+      </div>
+
+      <div id="s-paid" hidden>
+        <h1>Payment confirmed. Your copy is ready.</h1>
+        <p id="paid-lead">Thank you for buying Diplomacy Unveiled.</p>
+        <div class="panel">
+          <dl>
+            <dt>Receipt number</dt><dd id="r-no"></dd>
+            <dt>Amount paid</dt><dd id="r-amount"></dd>
+            <dt>Receipt sent to</dt><dd id="r-email"></dd>
+          </dl>
+        </div>
+        <div class="actions">
+          <a class="btn btn-solid" id="dl" href="#">Download your copy</a>
+        </div>
+        <p class="note" id="dl-note"></p>
+
+        <div class="resend">
+          <p class="note">Not seeing the email? Check spam or promotions, or send it again.</p>
+          <button class="btn btn-line" id="resend" type="button">Email me the receipt again</button>
+          <p id="resend-msg" role="status"></p>
+        </div>
+      </div>
+
+      <div id="s-delayed" hidden>
+        <h1>Payment confirmed. We are preparing your copy.</h1>
+        <p>Your payment went through, but your download is taking longer than usual to set up. Nothing is lost and you have not been charged twice. We will email your receipt and download link to <strong id="d-email"></strong> shortly.</p>
+        <p>If nothing arrives within 15 minutes, write to <a href="mailto:{{SUPPORT_EMAIL}}">{{SUPPORT_EMAIL}}</a> and quote receipt <strong id="d-no"></strong>.</p>
+      </div>
+
+      <div id="s-pending" hidden>
+        <h1>We are still waiting for the bank</h1>
+        <p>Your payment has not been confirmed yet. Some banks take a few minutes. If you were charged, your receipt and download link will be emailed to you as soon as it clears, so you do not need to pay again.</p>
+        <div class="actions">
+          <button class="btn btn-solid" id="recheck" type="button">Check again</button>
+          <a class="btn btn-line" href="mailto:{{SUPPORT_EMAIL}}">Contact support</a>
+        </div>
+      </div>
+
+      <div id="s-failed" hidden>
+        <h1>Your payment did not go through</h1>
+        <p>You have not been charged for this order. You can go back and try again, with the same card or a different payment method.</p>
+        <div class="actions">
+          <a class="btn btn-solid" href="/#buy">Try again</a>
+          <a class="btn btn-line" href="mailto:{{SUPPORT_EMAIL}}">Contact support</a>
+        </div>
+      </div>
+
+      <div id="s-unknown" hidden>
+        <h1>We could not find that order</h1>
+        <p>The link may be incomplete. If you have just paid, your receipt and download link are in your email. Otherwise, you can start a purchase from the home page.</p>
+        <div class="actions">
+          <a class="btn btn-solid" href="/#buy">Go to the book</a>
+          <a class="btn btn-line" href="mailto:{{SUPPORT_EMAIL}}">Contact support</a>
+        </div>
+      </div>
+
+      <div id="s-error" hidden>
+        <h1>We could not check your payment just now</h1>
+        <p>This is a problem on our side, not with your payment. Try again in a moment.</p>
+        <div class="actions">
+          <button class="btn btn-solid" id="retry" type="button">Check again</button>
+          <a class="btn btn-line" href="mailto:{{SUPPORT_EMAIL}}">Contact support</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<script src="/js/thanks.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "name": "diplomacy-unveiled",
+  "version": "1.0.0",
+  "description": "Sales site and Flutterwave checkout for the ebook Diplomacy Unveiled",
+  "main": "src/server.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node test/e2e.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "express": "^4.22.3",
+    "nodemailer": "^10.6.3",
+    "pdf-lib": "^1.17.1"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}

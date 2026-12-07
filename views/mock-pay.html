@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Local test payment | Diplomacy Unveiled</title>
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<main class="page">
+  <div class="wrap">
+    <div class="narrow">
+      <h1>Local test payment</h1>
+      <p>This stands in for the Flutterwave payment page while you develop locally. It does not exist in production and no money moves.</p>
+      <div class="panel"><dl><dt>Amount</dt><dd>{{PRICE_FULL}}</dd></dl></div>
+      <div class="actions">
+        <button class="btn btn-solid" id="ok" type="button">Simulate successful payment</button>
+        <button class="btn btn-line" id="bad" type="button">Simulate failed payment</button>
+      </div>
+      <p class="msg-bad" id="out" role="alert"></p>
+    </div>
+  </div>
+</main>
+<script src="/js/mock-pay.js" defer></script>
+</body>
+</html>
